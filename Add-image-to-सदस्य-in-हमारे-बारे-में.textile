@@ -6,6 +6,7 @@ rajbhasha-website > src > assets
   
 Example: Image name is dummy.jpg
 Copy paste dummy.jpg into assets folder
+
 ***
 Code that must be modified for your image to reflect in the website:
 
