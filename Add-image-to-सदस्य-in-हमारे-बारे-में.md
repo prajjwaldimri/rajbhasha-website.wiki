@@ -11,7 +11,7 @@ Code that must be modified for your image to reflect in the website:
 
 Open the File by following the path:
 rajbhasha-website > src > components > FloatingNav.vue  
-***
+
 Now, Hold Ctrl + F 
 Then in that find bar write सदस्य and hit enter
 
