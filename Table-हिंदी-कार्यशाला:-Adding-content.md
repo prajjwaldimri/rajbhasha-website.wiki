@@ -2,7 +2,7 @@ Code that must be modified for adding content :
 
 Open the File in code editor by following the path:
 
-Rajbhasha > rajbhasha-website > src > views > Workshop.vue
+Rajbhasha > rajbhasha-website > src > views > Writings.vue
 
 Now, Hold Ctrl + F
 
