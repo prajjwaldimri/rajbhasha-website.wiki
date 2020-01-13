@@ -1,6 +1,7 @@
 Add your image to assets folder:
 
-Path to Follow
+Path to Follow:
+
 rajbhasha-website > src > assets
   
 Example: Image name is dummy.jpg
