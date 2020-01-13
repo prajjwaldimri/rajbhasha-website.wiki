@@ -14,7 +14,7 @@ Code that must be modified for your image to reflect in the website:
 
 Open the File in code editor by following the path:
 
-Rajbhasha > rajbhasha-website > src > views > Home.vue
+Rajbhasha > rajbhasha-website > src > views > Message.vue
 
 Now, Hold Ctrl + F
 
