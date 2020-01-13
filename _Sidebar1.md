@@ -1,1 +1,0 @@
-Add image to कार्यकलाप 
