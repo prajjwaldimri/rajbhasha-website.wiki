@@ -84,7 +84,7 @@ Note:
         date: "17 / 01 / 2020",
         subject: "President's Speech",
         download: "डाउनलोड"
-    }
+    },
 
 Save the file with the command Ctrl + S
 
