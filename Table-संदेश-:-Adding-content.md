@@ -84,7 +84,7 @@ Note:
         date: "17 / 01 / 2020",
         subject: "President's Speech",
         download: "डाउनलोड"
-    } //Add a comma here before adding content
+    }
 
 Save the file with the command Ctrl + S
 
