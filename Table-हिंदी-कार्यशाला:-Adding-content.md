@@ -15,6 +15,7 @@ You'll see data will be highlighted in the code below:
     fixedHeader: false,
     height: 300,
     information: [
+      //Add code here
       {
         date: "28 / 12 / 2019",
         subject: "I saw what you emanate I held my hand to ",
@@ -49,7 +50,7 @@ You'll see data will be highlighted in the code below:
         date: "33 / 12 / 2019",
         subject: "Are you even there? I miss the way you felt to breathe",
         office_order: "Download"
-      } //Add a comma here before adding content
+      } 
     ],
     breadcrumbs: [
       {
@@ -65,15 +66,13 @@ You'll see data will be highlighted in the code below:
     ]
     })
 ***
-Follow the comment written after // and Add a comma immediately after closing curly braces: Ex: Before } -> After },
-***
-Paste the below code in the next line
+Paste the below code in the next line of the comment //Add code here 
 
     {
         date: "dd / mm / yyyy",
         subject: "Content that must be written ",
         office_order: "Download"
-    } //Add a comma here before adding content
+    }, 
 ***
 Note: 
 --
@@ -84,7 +83,7 @@ Note:
         date: "20 / 01 / 2020",
         subject: "Rajbasha Workshop",
         office_order: "Download"
-    } //Add a comma here before adding content
+    }, 
 
 Save the file with the command Ctrl + S
 
