@@ -67,4 +67,11 @@ Note:
         image: require("@/assets/dummy.jpg")
     }//Add a comma here before adding another slide
 
+Save the file with the command Ctrl + S
+
+***
+In terminal, run the command
+
+\Rajbhasha\rajbhasha-website> npm run serve
+
  
