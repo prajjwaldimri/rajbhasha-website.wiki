@@ -1,0 +1,51 @@
+Add your image to assets folder:
+
+From File Explorer Follow the Path : 
+
+Rajbhasha > rajbhasha-website > src > assets
+  
+Example: Image name is dummy.jpg
+
+Copy paste dummy.jpg into assets folder
+
+***
+
+Code that must be modified for your image to reflect in the website:
+
+Open the File in code editor by following the path:
+
+Rajbhasha > rajbhasha-website > src > components > FloatingNav.vue  
+
+Now, Hold Ctrl + F 
+
+Then in that find bar write राजभाषा संकल्प and hit enter
+
+You'll see राजभाषा संकल्प will be highlighted in the code below:
+
+***
+          .lang-resolution.floatingNavFlex
+            v-img(src="@/assets/oath.jpg" height="70" width="140")
+            v-row.pl-3
+              router-link(to="/resolution")
+                v-btn(text).textDecorations राजभाषा संकल्प
+
+***
+
+Here, v-img is a tag that helps to change the image
+
+So, change the image name in v-img tag
+
+Example: 
+            v-img(src="@/assets/oath.jpg" height="70" width="140")
+
+-- Change oath.jpg to dummy.jpg
+
+            v-img(src="@/assets/dummy.jpg" height="70" width="140")
+
+
+Save the file with the command Ctrl + S
+
+***
+In terminal, run the command
+
+\Rajbhasha\rajbhasha-website> npm run serve
